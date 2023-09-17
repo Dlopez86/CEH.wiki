@@ -174,3 +174,11 @@ Determine TTL (max 255)
 `ping www.google.es -i 3 `
 
 
+**OSINT**
+
+https://osintframework.com/
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/b0850cf3-401a-42fe-98a5-cceb2da02597)
+
+
+
