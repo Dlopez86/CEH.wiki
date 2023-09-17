@@ -19,6 +19,7 @@ https://search.censys.io/
 
 
 https://whois.domaintools.com/
+
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/f0ca5c4a-10d9-40ee-8fb7-aebf7d27c6dd)
 
 
@@ -43,6 +44,9 @@ To obtain the domain's authoritative name server
 to determine the IP address of the name server
 
 `set type=a`
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/709a1fc8-0f23-4d7b-a3a1-a1f9a9c16ebe)
+
 
 
 Finde people
