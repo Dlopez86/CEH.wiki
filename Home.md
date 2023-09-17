@@ -64,6 +64,13 @@ It allows you to download a World Wide Web site from the Internet to a local dir
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/0b9ce0cf-6ab2-44ce-a6ef-422fab573b4f)
 
 
+**Wordlist Generate (from website)**
+`cewl -d 2 -m 5 https://www.hola.com `
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/a05bfe8d-c3ca-4af1-94df-2b6280839294)
+
+
+
 
 **PING**
 
