@@ -54,6 +54,12 @@ to determine the IP address of the name server
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/557f6be3-71d1-4c84-91a2-d7a18d6df78c)
 
 
+**locate the network range**
+
+https://search.arin.net/rdap/?query=162.251.123.19
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/2b381b85-a4f3-495b-9457-e88f98207b45)
+
 
 Finde people
 https://www.peekyou.com/
