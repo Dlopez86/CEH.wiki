@@ -28,6 +28,14 @@ https://whois.domaintools.com/
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/272281df-8a8a-4bc2-8a57-7270ccebfe9c)
 
 
+`billcipher`
+
+python3 billcipher.py
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/2e2e6e21-6045-4e64-a29a-2cc10d33fd4e)
+
+
+
 **NSLOOKUP**
 `nslookup`
 
