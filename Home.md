@@ -34,3 +34,8 @@ This tool gathers emails, subdomains, hosts, employee names, open ports, and ban
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/29065dcc-de2d-4b59-85f7-064958d4a8c8)
 
 
+**PING**
+Determine packet/frame size
+ping www.google.es -f -l 1500
+
+
