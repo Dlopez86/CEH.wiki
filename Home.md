@@ -61,12 +61,44 @@ https://search.arin.net/rdap/?query=162.251.123.19
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/2b381b85-a4f3-495b-9457-e88f98207b45)
 
 
-Finde people
+**Find people**
 https://www.peekyou.com/
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/c74bc0f2-e627-4c5e-881b-d97ce59ba872)
 
 Sherlock (Find social media accounts)
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/f73b093b-d860-43be-bef3-108ef3a75866)
+
+
+
+**gather personnel information**
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/7717670a-deaa-43ec-a913-10b79145b96b)
+
+`help`
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/48551046-f8f6-4141-9b88-d3d4a780c9f3)
+
+`marketplace install all`
+
+`modules search`
+
+`workspaces create MW`
+
+`db insert domains`
+
+`show domains`
+
+`modules load brute`
+
+`modules load recon/domains-contacts/whois_poc`
+
+`run`
+
+`back`
+
+`modules load recon/domains-hosts/bing_domain_web`
+
+`run`
 
 
 **theHarvester:** 
