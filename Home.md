@@ -18,6 +18,10 @@ https://search.censys.io/
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/7b8d34fe-df8c-4d42-a9a8-27fca6d51484)
 
 
+https://whois.domaintools.com/
+![image](https://github.com/Dlopez86/CEH/assets/145257362/f0ca5c4a-10d9-40ee-8fb7-aebf7d27c6dd)
+
+
 (https://centralops.net/co/)
 
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/272281df-8a8a-4bc2-8a57-7270ccebfe9c)
