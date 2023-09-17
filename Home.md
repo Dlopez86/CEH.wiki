@@ -90,9 +90,11 @@ Sherlock (Find social media accounts)
 
 `modules load brute`
 
-`modules load recon/domains-contacts/whois_poc`
+`recon/domains-hosts/brute_hosts`
 
 `run`
+
+`Show hosts`
 
 `back`
 
