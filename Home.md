@@ -38,4 +38,7 @@ This tool gathers emails, subdomains, hosts, employee names, open ports, and ban
 Determine packet/frame size
 ping www.google.es -f -l 1500
 
+Determine TTL (max 255)
+ping www.google.es -i 3 
+
 
