@@ -48,6 +48,12 @@ to determine the IP address of the name server
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/709a1fc8-0f23-4d7b-a3a1-a1f9a9c16ebe)
 
 
+**REVERSE DNS**
+`dnsrecon.py -r 205.251.242.103-205.251.242.200`
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/557f6be3-71d1-4c84-91a2-d7a18d6df78c)
+
+
 
 Finde people
 https://www.peekyou.com/
