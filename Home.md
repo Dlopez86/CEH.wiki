@@ -27,6 +27,24 @@ https://whois.domaintools.com/
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/272281df-8a8a-4bc2-8a57-7270ccebfe9c)
 
 
+**NSLOOKUP**
+`nslookup`
+
+set type=a and press Enter. Setting the type as “a” configures nslookup to query for the IP address of a given domain
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/d8d34454-6085-4b2c-9241-67357f314000)
+
+To obtain the domain's authoritative name server
+
+`set type=cname`
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/3ae8095d-ea29-4fc2-a9ee-186fe6841390)
+
+to determine the IP address of the name server
+
+`set type=a`
+
+
 Finde people
 https://www.peekyou.com/
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/c74bc0f2-e627-4c5e-881b-d97ce59ba872)
