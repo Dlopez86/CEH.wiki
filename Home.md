@@ -39,6 +39,12 @@ This tool gathers emails, subdomains, hosts, employee names, open ports, and ban
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/29065dcc-de2d-4b59-85f7-064958d4a8c8)
 
 
+**Grecon**
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/0ae0bafc-d0a5-42ef-83b0-b2d629e598a9)
+
+
+
 **Photon:** 
 
 Photon is a Python script used to crawl a given target URL to obtain information such as URLs (in-scope and out-of-scope), URLs with parameters, email, social media accounts, files, secret keys and subdomains. 
