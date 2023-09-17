@@ -22,6 +22,10 @@ Finde people
 https://www.peekyou.com/
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/c74bc0f2-e627-4c5e-881b-d97ce59ba872)
 
+Sherlock (Find social media accounts)
+![image](https://github.com/Dlopez86/CEH/assets/145257362/f73b093b-d860-43be-bef3-108ef3a75866)
+
+
 **theHarvester:** 
 
 This tool gathers emails, subdomains, hosts, employee names, open ports, and banners from different public sources such as search engines
