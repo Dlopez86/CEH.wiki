@@ -47,6 +47,12 @@ Photon is a Python script used to crawl a given target URL to obtain information
 
 
 
+**WebData Extractor**
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/0b9ce0cf-6ab2-44ce-a6ef-422fab573b4f)
+
+
+
 **PING**
 
 Determine packet/frame size
