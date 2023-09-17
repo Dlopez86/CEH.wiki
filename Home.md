@@ -46,6 +46,12 @@ Photon is a Python script used to crawl a given target URL to obtain information
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/557bb85f-a5b5-4344-bc72-6401499c6744)
 
 
+**HTTrack**
+
+It allows you to download a World Wide Web site from the Internet to a local directory, building recursively all directories, getting HTML, images, and other files from the server to your computer.
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/c4d15a23-85bc-45df-9a25-3358a6437e4e)
+
 
 **WebData Extractor**
 
