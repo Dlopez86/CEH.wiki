@@ -34,6 +34,14 @@ This tool gathers emails, subdomains, hosts, employee names, open ports, and ban
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/29065dcc-de2d-4b59-85f7-064958d4a8c8)
 
 
+**Photon:** 
+
+Photon is a Python script used to crawl a given target URL to obtain information such as URLs (in-scope and out-of-scope), URLs with parameters, email, social media accounts, files, secret keys and subdomains. 
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/557bb85f-a5b5-4344-bc72-6401499c6744)
+
+
+
 **PING**
 
 Determine packet/frame size
