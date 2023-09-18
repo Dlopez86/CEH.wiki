@@ -329,7 +329,7 @@ ADexplorer
 
 `connection.bind()` 
 
-`server.info`
+`server.info` (CAN GET DOMAIN NAME)
 
 `connection.search(search_base='DC=dominio,DC=com',search_filter='(&(objectclass=*))',search_scope='SUBTREE', attributes='*')`
 
