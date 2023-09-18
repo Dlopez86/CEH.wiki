@@ -352,10 +352,17 @@ ADexplorer
 
 `nmap -p 2049 [Target IP Address]`
 
+
+***
+
 `echo "[TARGET IP" >> Target.txt`
 
 `superenum`
 
+***
+
+
+`python3 rpc-scan.py [Target IP address] --rpc`
 
 
 
