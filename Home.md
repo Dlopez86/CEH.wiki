@@ -387,7 +387,7 @@ ADexplorer
 
 ***
 
-`./dnsrecon.py -d [Target domain] -z`
+`./dnsrecon.py -d [Target domain] -z` (CAN CHECK DNSSEC) 
 
 `nmap -T4 -p 53 --script dns-brute [Target Domain]`
 
