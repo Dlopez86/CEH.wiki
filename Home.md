@@ -259,5 +259,14 @@ https://osintframework.com/
 
 **NetBIOS Enumeration**
 
-## Windows
+**Windows**
+
+`nbtstat -a [IP address of the remote machine] (Shows the netbios info of the remote machine) `
+
+`net use (shows the netbios mounted images)`
+
+
+**Linux**
+
+
 
