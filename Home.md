@@ -226,4 +226,11 @@ https://osintframework.com/
 `nmap -O -T4 [Target IP Range]`
 
 
+**Generate Packets**
+
+`hping3 [Target IP Address] --udp --rand-source --data 500`
+
+`hping3 [Target IP Address] --flood `
+
+
 
