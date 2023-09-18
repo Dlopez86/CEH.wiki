@@ -286,5 +286,9 @@ https://osintframework.com/
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/0ba118d8-a534-4ad7-94b9-4531278152a9)
 
 
+**Softperfect Network Scanner**
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/ced32fb9-7435-45e0-a670-393f3a76881a)
+
 
 
