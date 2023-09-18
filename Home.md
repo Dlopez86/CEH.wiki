@@ -382,3 +382,10 @@ ADexplorer
 `ls -d [Name Server]` (Zone Transfer)
 
 
+***
+
+`./dnsrecon.py -d [Target domain] -z`
+
+`nmap -T4 -p 53 --script dns-brute [Target Domain]`
+
+`nmap --script=broadcast-dns-service-discovery [Target Domain] `
