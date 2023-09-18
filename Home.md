@@ -182,3 +182,12 @@ https://osintframework.com/
 
 
 
+# Scanning Networks
+
+**Discovering hosts**
+
+`nmap -sn [Target IP Range]`
+`nmap -sn -PR [Target IP Range] (Scanner with ARP)`
+`nmap -sn -PU [Target IP Range] (Scanner UDP)`
+`nmap -sn -PE [Target IP Range] (Scanner ICMP)`
+
