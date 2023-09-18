@@ -285,6 +285,12 @@ https://osintframework.com/
 
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/0ba118d8-a534-4ad7-94b9-4531278152a9)
 
+`snmpwalk -v1 -c public [target IP]`
+
+`snmpwalk -v2c -c public [Target IP Address] `
+
+
+
 
 **Softperfect Network Scanner**
 
