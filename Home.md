@@ -202,6 +202,10 @@ https://osintframework.com/
 
 `nmap -sn -PO [Target IP Range] (Scanner IP protocol)`
 
+`sx arp [Target IP Range]`
+
+`sx tcp -p 1-65535 [Target IP Range]`
+
 
 **MEGAPING (Windows)**
 
