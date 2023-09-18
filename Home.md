@@ -382,6 +382,9 @@ ADexplorer
 `ls -d [Name Server]` (Zone Transfer)
 
 
+![image](https://github.com/Dlopez86/CEH/assets/145257362/b74620a1-0757-4edc-a1e8-dc3f5bf32ee6)
+
+
 ***
 
 `./dnsrecon.py -d [Target domain] -z`
