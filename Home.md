@@ -222,6 +222,7 @@ https://osintframework.com/
 **OS Discovery**
 
 `nmap --script smb-os-discovery.nse [Target IP Range]`
+
 `nmap -O -T4 [Target IP Range]`
 
 
