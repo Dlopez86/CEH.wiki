@@ -194,4 +194,12 @@ https://osintframework.com/
 
 `nmap -sn -PE [Target IP Range] (Scanner ICMP)`
 
+`nmap -sn -PM [Target IP Range] (Scanner ICMP block)`
+
+`nmap -sn -PS [Target IP Range] (Scanner SYN)`
+
+`nmap -sn -PA [Target IP Range] (Scanner ACK)`
+
+`nmap -sn -PO [Target IP Range] (Scanner IP protocol)`
+
 
