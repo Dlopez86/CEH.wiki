@@ -202,9 +202,16 @@ https://osintframework.com/
 
 `nmap -sn -PO [Target IP Range] (Scanner IP protocol)`
 
+`nmap -A -T4 [Target IP Range] (Agressive)`
+
 `sx arp [Target IP Range]`
 
 `sx tcp -p 1-65535 [Target IP Range]`
+
+`hping3 -8 0-100 -S [Target IP Address] -V`
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/b7bac8c7-f148-4954-b805-a16edc707565)
+
 
 
 **MEGAPING (Windows)**
