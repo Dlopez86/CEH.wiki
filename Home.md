@@ -281,7 +281,7 @@ https://osintframework.com/
 
 `nmap -sU -p 161 [Target IP address]` (Check 161 port)
 
-`snmp-check [Target IP Address]` (Get SNMP information with public string)
+`snmp-check [Target IP Address]` (Get SNMP information with public string) (CAN GET USERS ACCOUNTS)
 
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/0ba118d8-a534-4ad7-94b9-4531278152a9)
 
@@ -306,6 +306,38 @@ https://osintframework.com/
 
 
 **LDAP Enumeration**
+
+ADexplorer
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/3e977972-b0e6-4388-a537-62fad2bab5c8)
+
+
+`nmap -sU -p 389 [Target IP address]`
+
+`nmap -p 389 --script ldap-brute --script-args ldap.base='"cn=users,dc=dominio,dc=com"'` [Target IP Address] (CAN GET USER ACCOUNTS)
+
+
+**Script Python**
+
+`python3`
+
+`import ldap3`
+
+`server=ldap3.Server(’[Target IP Address]’, get_info=ldap3.ALL,port=[Target Port])`
+
+`connection=ldap3.Connection(server)`
+
+`connection.bind()` 
+
+`server.info`
+
+`connection.search(search_base='DC=dominio,DC=com',search_filter='(&(objectclass=*))',search_scope='SUBTREE', attributes='*')`
+
+`connection.entries `
+
+`connection.search(search_base='DC=cominio,DC=com',search_filter='(&(objectclass=person))',search_scope='SUBTREE', attributes='userpassword')`
+
+`connection.entries`
 
 
 
