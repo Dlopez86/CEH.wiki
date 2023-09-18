@@ -274,13 +274,16 @@ https://osintframework.com/
 `nmap -sU -p 137 --script nbstat.nse [Target IP Address]`
 
 
+***
+
 
 **SNMP Enumeration**
 
 `nmap -sU -p 161 [Target IP address]` (Check 161 port)
 
+`snmp-check [Target IP Address]` (Get SNMP information with public string)
 
-
+![image](https://github.com/Dlopez86/CEH/assets/145257362/0ba118d8-a534-4ad7-94b9-4531278152a9)
 
 
 
