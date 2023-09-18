@@ -317,13 +317,13 @@ ADexplorer
 `nmap -p 389 --script ldap-brute --script-args ldap.base='"cn=users,dc=dominio,dc=com"'` [Target IP Address] (CAN GET USER ACCOUNTS)
 
 
-**Script Python**
+**Script Python** (CAN GET USER ACCOUNTS)
 
 `python3`
 
 `import ldap3`
 
-`server=ldap3.Server(’[Target IP Address]’, get_info=ldap3.ALL,port=[Target Port])`
+`server=ldap3.Server('[Target IP Address]', get_info=ldap3.ALL,port=[Target Port])`
 
 `connection=ldap3.Connection(server)`
 
