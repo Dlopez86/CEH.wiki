@@ -317,6 +317,13 @@ ADexplorer
 `nmap -p 389 --script ldap-brute --script-args ldap.base='"cn=users,dc=dominio,dc=com"'` [Target IP Address] (CAN GET USER ACCOUNTS)
 
 
+`ldapsearch -h [Target IP Address] -x -s base namingcontexts`
+
+`ldapsearch -h [Target IP Address] -x -b "DC=DOMAIN,DC=com"`
+
+`ldapsearch -x -h [Target IP Address] -b "DC=DOMAIN,DC=com" "objectclass=*"`
+
+
 **Script Python** (CAN GET USER ACCOUNTS)
 
 `python3`
