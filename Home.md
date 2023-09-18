@@ -219,4 +219,10 @@ https://osintframework.com/
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/cc0f9d44-61d0-4599-b652-ec0344f0f9dd)
 
 
+`OS Discovery`
+
+`nmap --script smb-os-discovery.nse [Target IP Range]`
+`nmap -O -T4 [Target IP Range]`
+
+
 
