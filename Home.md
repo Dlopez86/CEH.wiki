@@ -265,8 +265,23 @@ https://osintframework.com/
 
 `net use (shows the netbios mounted images)`
 
+![image](https://github.com/Dlopez86/CEH/assets/145257362/a9430f19-90b0-419b-b16b-1af24afd7eb6)
+
+
 
 **Linux**
+
+`nmap -sU -p 137 --script nbstat.nse [Target IP Address]`
+
+
+
+**SNMP Enumeration**
+
+`nmap -sU -p 161 [Target IP address]` (Check 161 port)
+
+
+
+
 
 
 
