@@ -361,8 +361,24 @@ ADexplorer
 
 ***
 
-
 `python3 rpc-scan.py [Target IP address] --rpc`
 
+
+**DNS**
+
+`dig ns [Target Domain]`
+
+`dig @[[NameServer]] [[Target Domain]] axfr` (Zone Transfer)
+
+
+***
+
+`nslookup`
+
+`set querytype=soa`
+
+`Enter the domain name`
+
+`ls -d [Name Server]` (Zone Transfer)
 
 
