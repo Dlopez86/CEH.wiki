@@ -289,12 +289,25 @@ https://osintframework.com/
 
 `snmpwalk -v2c -c public [Target IP Address] `
 
+`nmap -sU -p 161 --script=snmp-sysdescr [target IP Address]`
+
+`nmap -sU -p 161 --script=snmp-processes [target IP Address]`
+
+`nmap -sU -p 161 --script=snmp-win32-software [target IP Address] `
+
+`nmap -sU -p 161 --script=snmp-interfaces [target IP Address]`
 
 
 
 **Softperfect Network Scanner**
 
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/ced32fb9-7435-45e0-a670-393f3a76881a)
+
+
+
+**LDAP Enumeration**
+
+
 
 
 
