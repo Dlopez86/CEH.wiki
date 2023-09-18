@@ -226,6 +226,22 @@ https://osintframework.com/
 `nmap -O -T4 [Target IP Range]`
 
 
+"auxiliary/scanner/smb/smb_version" 
+
+`service postgresql start`
+
+`msfconsole`
+
+`Search [Module]`
+
+`use auxiliary/scanner/smb/smb_version`
+
+`SET RHOSTS [RANGE IP]`
+
+`run`
+
+
+
 **Generate Packets**
 
 `hping3 [Target IP Address] --udp --rand-source --data 500`
