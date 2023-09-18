@@ -348,5 +348,14 @@ ADexplorer
 
 
 
+**NFS**
+
+`nmap -p 2049 [Target IP Address]`
+
+`echo "[TARGET IP" >> Target.txt`
+
+`superenum`
+
+
 
 
