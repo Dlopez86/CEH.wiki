@@ -392,3 +392,5 @@ ADexplorer
 `nmap -T4 -p 53 --script dns-brute [Target Domain]`
 
 `nmap --script=broadcast-dns-service-discovery [Target Domain] `
+
+nmap --script dns-srv-enum --script-args "dns-srv-enum.domain='[Target Domain]'”
