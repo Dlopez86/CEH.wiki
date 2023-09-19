@@ -469,4 +469,10 @@ Pentesting --> Vulnerability Analysis --> Openvas - Greenbone --> Start Greenbon
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/e3851f57-904a-4ee1-8205-e526c3eac643)
 
 
+**NIKTO**
 
+Pentesting --> Web Application Analysis --> Web Vulnerability Scanners --> nikto
+
+`nikto -h (Target Website) -Tuning x` (Scan with all tunning options enabled)
+
+`nikto -h (Target Website) -Cgidirs all` (CHECK ALL CGI DIRECTORIES)
