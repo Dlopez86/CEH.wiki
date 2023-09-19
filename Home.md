@@ -446,3 +446,8 @@ https://cwe.mitre.org/
 
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/90933439-7709-488c-b322-d9b914ee18d8)
 
+
+https://cve.mitre.org/index.html
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/5eb3d438-9004-4cd9-b85b-ac2145d4cf68)
+
