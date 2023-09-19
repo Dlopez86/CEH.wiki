@@ -457,3 +457,10 @@ https://nvd.nist.gov/vuln-metrics/cvss#
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/df1f0de6-ad88-474f-abdd-bca19b9a9a62)
 
 
+**OpenVAS**
+
+Pentesting --> Vulnerability Analysis --> Openvas - Greenbone --> Start Greenbone Vulnerability Manager Service
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/ec858bc1-3846-4027-acd0-28aa08d3d98b)
+
+
