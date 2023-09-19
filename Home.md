@@ -410,6 +410,7 @@ ADexplorer
 **SMB**
 
 GET SMB Version enabled:
+CAN GET SHARED FOLDERS:
 
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/dd1cda5a-2b0c-4d6e-ab25-ebd05e5bd81d)
 
