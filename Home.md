@@ -212,6 +212,11 @@ https://osintframework.com/
 
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/b7bac8c7-f148-4954-b805-a16edc707565)
 
+Advanced IP Scanner
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/7d86a369-7f9f-48d7-a4f3-e54495905265)
+
+
 
 
 **MEGAPING (Windows)**
@@ -414,5 +419,9 @@ CAN GET SHARED FOLDERS:
 
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/dd1cda5a-2b0c-4d6e-ab25-ebd05e5bd81d)
 
+
+**HTTP SERVER**
+
+`nmap -p80,443 --script http-headers [TARGET IP]`
 
 
