@@ -476,3 +476,5 @@ Pentesting --> Web Application Analysis --> Web Vulnerability Scanners --> nikto
 `nikto -h (Target Website) -Tuning x` (Scan with all tunning options enabled)
 
 `nikto -h (Target Website) -Cgidirs all` (CHECK ALL CGI DIRECTORIES)
+
+`nikto -h (Target Website)` (SHOWS HOST HEADERS)
