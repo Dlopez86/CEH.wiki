@@ -425,3 +425,16 @@ CAN GET SHARED FOLDERS:
 `nmap -p80,443 --script http-headers [TARGET IP]`
 
 
+** Windows and Samba systems**
+
+`enum4linux -a -n [Target IP Address] ` (CAN GET USER ACCOUNTS)
+
+`enum4linux -u USER -p PASSWORD -n [Target IP Address]`
+
+`enum4linux -u USER -p PASSWORD -U [Target IP Address]`
+
+`enum4linux -u USER -p PASSWORD -o [Target IP Address]`
+
+`enum4linux -u USER -p PASSWORD -G [Target IP Address]`
+
+`enum4linux -u USER -p PASSWORD -S [Target IP Address]`
