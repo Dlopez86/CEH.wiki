@@ -425,7 +425,7 @@ CAN GET SHARED FOLDERS:
 `nmap -p80,443 --script http-headers [TARGET IP]`
 
 
-** Windows and Samba systems**
+**Windows and Samba systems**
 
 `enum4linux -a -n [Target IP Address] ` (CAN GET USER ACCOUNTS)
 
