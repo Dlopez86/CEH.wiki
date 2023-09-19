@@ -394,3 +394,17 @@ ADexplorer
 `nmap --script=broadcast-dns-service-discovery [Target Domain] `
 
 `nmap --script dns-srv-enum --script-args "dns-srv-enum.domain='[Target Domain]'"`
+
+
+
+**SMTP**
+
+`nmap -p 25 --script=smtp-enum-users [Target IP Address]` (CAN GET USERS ACCOUNTS)
+
+`nmap -p 25 --script=smtp-open-relay [Target IP Address]`
+
+`nmap -p 25 --script=smtp-commands [Target IP Address]`
+
+
+
+
