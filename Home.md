@@ -438,3 +438,11 @@ CAN GET SHARED FOLDERS:
 `enum4linux -u USER -p PASSWORD -G [Target IP Address]`
 
 `enum4linux -u USER -p PASSWORD -S [Target IP Address]`
+
+
+# Vulnerability Analysis
+
+https://cwe.mitre.org/
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/90933439-7709-488c-b322-d9b914ee18d8)
+
