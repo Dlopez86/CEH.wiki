@@ -451,3 +451,9 @@ https://cve.mitre.org/index.html
 
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/5eb3d438-9004-4cd9-b85b-ac2145d4cf68)
 
+
+https://nvd.nist.gov/vuln-metrics/cvss#
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/df1f0de6-ad88-474f-abdd-bca19b9a9a62)
+
+
