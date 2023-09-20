@@ -204,6 +204,9 @@ https://osintframework.com/
 
 `nmap -A -T4 [Target IP Range] (Agressive)`
 
+`nmap -sC -sV -p- -A -v -T4 [Target IP Range]` (Scripts Versions Ports and OS-SCAN)
+
+
 `sx arp [Target IP Range]`
 
 `sx tcp -p 1-65535 [Target IP Range]`
