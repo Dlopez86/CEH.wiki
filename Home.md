@@ -328,6 +328,8 @@ ADexplorer
 
 `ldapsearch -x -h [Target IP Address] -b "DC=DOMAIN,DC=com" "objectclass=*"`
 
+`ldapsearch -x -h 10.10.10.25 -b "dc=DOMAIN,dc=com" "objectclass=user" cn=user`
+
 
 **Script Python** (CAN GET USER ACCOUNTS)
 
