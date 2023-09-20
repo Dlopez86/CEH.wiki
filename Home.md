@@ -186,6 +186,8 @@ https://osintframework.com/
 
 **Discovering hosts**
 
+`nmap -sP [Target IP Range]`  (Ping Sweep)
+
 `nmap -sn [Target IP Range]`
 
 `nmap -sn -PR [Target IP Range] (Scanner with ARP)`
