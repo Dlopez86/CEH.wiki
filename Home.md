@@ -612,5 +612,16 @@ john --format=NT --wordlist=wordlist.txt  hash_ntlm.txt
 `clearev`
 
 
+**Ocultamiento de ficheros**
+
+NFS Stream
+
+`type c:\tmp\calc.exe > c:\tmp\readme.txt:calc.exe`
+
+`mklink mailicious.exe readme.txt:calc.exe`
+
+`dir /r` (Detect hidden files)
+
+
 
 
