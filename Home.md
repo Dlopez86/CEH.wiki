@@ -641,4 +641,21 @@ https://stegonline.georgeom.net/upload
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/14dce647-2156-4af2-9e02-81c148b0b25c)
 
 
+**COVERT CHANNEL **
+
+`cc -o covert_tcp covert_tcp.c`
+
+
+LISTENER
+
+`./covert_tcp -dest [IP Propia] -source [IP emisor] -source_port 9999 -dest_port 8888 -server -file /message.txt`
+
+
+SENDER
+
+`./covert_tcp -dest [IP Destino] -source [IP Propia] -source_port 8888 -dest_port 9999 -file /message.txt`
+
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/3f33002d-3bdd-48bf-bd0f-87aad6e91646)
+
 
