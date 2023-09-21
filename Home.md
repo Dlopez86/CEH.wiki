@@ -512,6 +512,9 @@ Pentesting --> Web Application Analysis --> Web Vulnerability Scanners --> nikto
 
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/07347480-53b1-4c82-9134-aa98b37ddae9)
 
+![image](https://github.com/Dlopez86/CEH/assets/145257362/935d7276-ca55-4a5f-be20-609546e55dbd)
+
+
 
 
 
