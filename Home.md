@@ -564,6 +564,15 @@ https://www.hackingarticles.in/metasploit-for-pentester-migrate/
 `make` (And execute)
 
 
+**PERSISTENCE**
+
+Wmi
+
+`upload Wmi-Persistence-master`
+
+
+
+
 **NFS MISCONFIGURATION**
 
 `nmap -p2049 [IPRANGE]` (Detecta el servicio NFS)
