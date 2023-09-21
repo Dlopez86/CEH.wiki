@@ -620,6 +620,16 @@ john --format=NT --wordlist=wordlist.txt  hash_ntlm.txt
 `cipher /w:[Drive or Folder or File Location]` (overwrite deleted files)
 
 
+***
+
+`export HISTSIZE=0` (Disable bash shell history)
+
+`history -c` (Clear history)
+
+`history -w` (Clear history of the current session)
+
+
+
 **Ocultamiento de ficheros**
 
 NFS Stream
