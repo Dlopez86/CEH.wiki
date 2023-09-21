@@ -514,6 +514,17 @@ Pentesting --> Web Application Analysis --> Web Vulnerability Scanners --> nikto
 
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/935d7276-ca55-4a5f-be20-609546e55dbd)
 
+**Ninja Jonin **
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/7db96918-9fb6-465a-a794-da1d21dc5785)
+
+`list (SHOWS all connected machined)`
+
+`connect [n] (connect to a machine)`
+
+`change (Change to a cmd)`
+
+
 
 
 
