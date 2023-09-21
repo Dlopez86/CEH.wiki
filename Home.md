@@ -559,6 +559,11 @@ https://www.hackingarticles.in/metasploit-for-pentester-migrate/
 `BeRoot.exe`
 
 
+**pkexec CVE-2021-4034**
+
+`make` (And execute)
+ 
+
 **Dump hashes**
 
 `post/windows/gather/smart_hashdump`
