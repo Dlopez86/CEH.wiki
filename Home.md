@@ -609,7 +609,15 @@ john --format=NT --wordlist=wordlist.txt  hash_ntlm.txt
 
 **Limpiar huellas**
 
-`clearev`
+`clearev` (METASPLOIT)
+
+`Clear_Event_Viewer_Logs.bat`
+
+`wevtutil el` (Display a list of event logs)
+
+`wevtutil cl [log_name]` (Clear log)
+
+`cipher /w:[Drive or Folder or File Location]` (overwrite deleted files)
 
 
 **Ocultamiento de ficheros**
