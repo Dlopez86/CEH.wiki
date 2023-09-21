@@ -504,7 +504,7 @@ Pentesting --> Web Application Analysis --> Web Vulnerability Scanners --> nikto
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/af034c21-5d5e-43ae-817c-a419408357a9)
 
 
-**Armitage **
+**Armitage**
 
 `service postgresql start`
 
