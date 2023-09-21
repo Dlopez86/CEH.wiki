@@ -489,3 +489,9 @@ Pentesting --> Web Application Analysis --> Web Vulnerability Scanners --> nikto
 `nikto -h (Target Website) -Cgidirs all` (CHECK ALL CGI DIRECTORIES)
 
 `nikto -h (Target Website)` (SHOWS HOST HEADERS)
+
+
+# System Hacking
+
+`responder -I eth0` [CAPTURE SMB SHARED INFORMATION]
+
