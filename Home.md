@@ -525,7 +525,7 @@ Pentesting --> Web Application Analysis --> Web Vulnerability Scanners --> nikto
 `change (Change to a cmd)`
 
 
-**MSFVENOM **
+**MSFVENOM**
 
 https://book.hacktricks.xyz/generic-methodologies-and-resources/shells/msfvenom
 
