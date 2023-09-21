@@ -659,3 +659,14 @@ SENDER
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/3f33002d-3bdd-48bf-bd0f-87aad6e91646)
 
 
+
+**Enable, and Clear Audit Policies using Auditpol**
+
+`auditpol /get /category:*` (GET ALL POLICIES)
+
+`auditpol /set /category:"system","account logon" /success:enable /failure:enable` (ENABLE AUDIT POLICIES)
+
+`auditpol /clear /y` (Clear audit policies)
+
+
+
