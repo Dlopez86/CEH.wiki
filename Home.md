@@ -623,5 +623,14 @@ NFS Stream
 `dir /r` (Detect hidden files)
 
 
+**ESTEGANOGRAFÍA**
+
+Ocultar un mensaje en un fichero de texto
+
+snow -C -m "this is the secret message you cannot read" -p "passoword" readme.txt readme2.txt
+
+Mostrar un mensaje oculto en un fichero de texto
+
+snow -C -p "passoword" readme2.txt.
 
 
