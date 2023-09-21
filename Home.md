@@ -493,5 +493,13 @@ Pentesting --> Web Application Analysis --> Web Vulnerability Scanners --> nikto
 
 # System Hacking
 
+
 `responder -I eth0` [CAPTURE SMB SHARED INFORMATION]
+
+
+**Password Cracking Windows**
+
+**L0phtCrack**
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/af034c21-5d5e-43ae-817c-a419408357a9)
 
