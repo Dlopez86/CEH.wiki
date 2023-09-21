@@ -634,3 +634,9 @@ Mostrar un mensaje oculto en un fichero de texto
 snow -C -p "passoword" readme2.txt.
 
 
+En imagenes:
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/14dce647-2156-4af2-9e02-81c148b0b25c)
+
+
+
