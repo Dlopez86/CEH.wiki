@@ -641,6 +641,22 @@ NFS Stream
 `dir /r` (Detect hidden files)
 
 
+***
+
+`attrib +h +s +r Test `
+
+`attrib -s -h -r Test`
+
+
+**Ocultamiento de cuentas**
+
+`net user Test /active:yes`
+
+`net user Test /active:yes`
+
+`net user Test /active:no` 
+
+
 **ESTEGANOGRAFÍA**
 
 Ocultar un mensaje en un fichero de texto
