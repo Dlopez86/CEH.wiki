@@ -545,7 +545,10 @@ https://book.hacktricks.xyz/generic-methodologies-and-resources/shells/msfvenom
 `sessions -i 1`
 
 
+
 **PRIVILEGE ESCALATION**
+
+https://www.hackingarticles.in/metasploit-for-pentester-migrate/
 
 use post/multi/recon/local_exploit_suggester
 
