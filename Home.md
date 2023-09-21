@@ -545,3 +545,8 @@ https://book.hacktricks.xyz/generic-methodologies-and-resources/shells/msfvenom
 `sessions -i 1`
 
 
+**PRIVILEGE SCALATION**
+
+use post/multi/recon/local_exploit_suggester
+
+
