@@ -797,3 +797,9 @@ C:\Program Files\jdk-17.0.2+8
 
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/7f6a8b55-c625-4a14-8c52-07d06bef9de4)
 
+
+`PROCESS MONITOR`
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/c3e30909-43c9-478e-859f-86cf75cc7282)
+
+
