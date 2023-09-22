@@ -742,3 +742,9 @@ https://www.hybrid-analysis.com
 
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/17971896-a270-4a8d-801d-e9303fafaee7)
 
+**Strings Search**
+
+`Bintext`
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/3e829f81-7abe-4f4e-bf63-89f611f042df)
+
