@@ -725,3 +725,10 @@ SENDER
 
 
 
+# Malware Threats
+
+**Crypters**
+
+swayze cryptor
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/0e9d41ac-f27c-4271-b274-cdc6ce2790eb)
