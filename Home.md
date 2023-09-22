@@ -767,3 +767,7 @@ https://www.hybrid-analysis.com
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/231bb336-f087-4ad6-9a7f-32cf1e6399b3)
 
 
+`PE Explorer`
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/a8092ae1-982b-40fb-9c5f-e845dce81ef6)
+
