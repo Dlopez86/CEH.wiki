@@ -760,4 +760,10 @@ https://www.hybrid-analysis.com
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/6a0b63b4-e08c-4bd3-aa81-e786f2365bf8)
 
 
+`DIE.exe (Detect It Easy)`
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/015bb867-5b8e-4e4b-ae15-753c297a6da6)
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/231bb336-f087-4ad6-9a7f-32cf1e6399b3)
+
 
