@@ -732,3 +732,13 @@ SENDER
 swayze cryptor
 
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/0e9d41ac-f27c-4271-b274-cdc6ce2790eb)
+
+
+**Malware Analysis**
+
+HYBRID ANALYSIS
+
+https://www.hybrid-analysis.com
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/17971896-a270-4a8d-801d-e9303fafaee7)
+
