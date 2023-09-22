@@ -790,3 +790,10 @@ C:\Program Files\jdk-17.0.2+8
 
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/22ef6ca4-ec9d-46d6-98ad-464973cc1bfb)
 
+
+`TCPVIEW && CURPORTS`
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/22423abb-a77c-4fed-b486-88d6d7790473)
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/7f6a8b55-c625-4a14-8c52-07d06bef9de4)
+
