@@ -782,4 +782,11 @@ https://www.hybrid-analysis.com
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/543cc7c5-17ac-4cd6-a77b-7b9bcbeebb6e)
 
 
+`GHIDRA`
+
+C:\Program Files\jdk-17.0.2+8
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/9e924ee4-9859-4e6c-808f-f9d7817ce776)
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/22ef6ca4-ec9d-46d6-98ad-464973cc1bfb)
 
