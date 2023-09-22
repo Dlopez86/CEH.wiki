@@ -771,3 +771,9 @@ https://www.hybrid-analysis.com
 
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/a8092ae1-982b-40fb-9c5f-e845dce81ef6)
 
+
+`Dependency Walker`
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/45701d3c-9a63-4a89-88a5-7ea43a25b405)
+
+
