@@ -777,3 +777,9 @@ https://www.hybrid-analysis.com
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/45701d3c-9a63-4a89-88a5-7ea43a25b405)
 
 
+`IDA Debugger`
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/543cc7c5-17ac-4cd6-a77b-7b9bcbeebb6e)
+
+
+
