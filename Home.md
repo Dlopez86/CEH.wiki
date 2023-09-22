@@ -825,3 +825,7 @@ C:\Program Files\jdk-17.0.2+8
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/376471ef-aa4d-4091-addf-c66358ec35a0)
 
 
+`Mirekusoft Install Monitor tool to detect hidden and background installations`
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/f4cb37c6-9d84-470c-b38e-f10f70226191)
+
