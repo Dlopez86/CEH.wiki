@@ -808,3 +808,15 @@ C:\Program Files\jdk-17.0.2+8
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/c3e30909-43c9-478e-859f-86cf75cc7282)
 
 
+`REG ORGANIZER`
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/d4ab6884-44f6-4404-b3cd-44606330e0e1)
+
+
+`SERVICE MANAGER (SRVMAN)`
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/e033b280-70c3-4a1f-9a46-43df3f42a35a)
+
+
+
+
