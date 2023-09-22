@@ -748,3 +748,16 @@ https://www.hybrid-analysis.com
 
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/3e829f81-7abe-4f4e-bf63-89f611f042df)
 
+
+**Packaging and Obfuscation Methods using PEid**
+
+`PEiD.exe`
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/b1488fbf-ae56-4ce7-add9-fb3f7c95d640)
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/f516b2ac-db2e-4474-81f7-50ba5726e6c0)
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/6a0b63b4-e08c-4bd3-aa81-e786f2365bf8)
+
+
+
