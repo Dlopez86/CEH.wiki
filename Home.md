@@ -959,6 +959,21 @@ https://phishtank.org/
 `run`
 
 
+**HOIC**
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/9bc4cd2b-a33a-40ae-958c-baf846cc4c58)
+
+
+**LOIC**
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/d32cf862-f7e0-4ff1-9b0a-40ca6e5b9526)
+
+
+**ANTI DDOS GUARDIAN**
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/ee442b28-5c03-4c4c-a33b-cbbfdb217121)
+
+
 
 
 
