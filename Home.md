@@ -904,3 +904,28 @@ Analize -> Expert information
 
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/19b976c8-889b-4581-bd02-d1961f0a57f7)
 
+
+# Social Engineering
+
+**Web clonner and Phising**
+
+`setoolkit` 
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/780a540a-118d-4e76-9c9e-979b5966f9f9)
+
+
+**Check URL phising:**
+
+https://sitereport.netcraft.com/
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/446eb31a-e7b5-4df3-870c-f0e0baeae8cc)
+
+https://phishtank.org/
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/6c65cafa-b0e9-498e-a4de-df54b510cff7)
+
+
+
+
+
+
