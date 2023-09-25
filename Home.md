@@ -853,6 +853,18 @@ C:\Program Files\jdk-17.0.2+8
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/a23d0f32-b75c-484b-80af-84bccc618302)
 
 
+**DETECT ARP SPOOFING AND MONITOR MODE**
+
+Detect ARP with Wireshark expert information
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/0112a3d4-3445-46eb-88c7-ec146a62b1e6)
+
+Detect monitor with NMAP
+
+`nmap --script=sniffer-detect [Target IP Address] `
+
+
+
 **MAC Changer**
 
 `Smac tool` (Change mac address -Windows-)
