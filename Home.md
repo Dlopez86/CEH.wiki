@@ -941,6 +941,8 @@ https://phishtank.org/
 
 `hping3 -2 -p (PORT) --flood (Target IP Address)` [UDP MODE]
 
+`hping3 -d 65538 -S -p 22 --flood`
+
 
 **Raven-storm**
 
