@@ -846,6 +846,9 @@ C:\Program Files\jdk-17.0.2+8
 
 `macof -i eth0 -n 100`
 
+`arpspoof -i eth0 -t [IP1] [IP2]` (Informs (IP2) that the target system (IP1) has our MAC address)
+
+
 
 **DHCP starvation**
 
