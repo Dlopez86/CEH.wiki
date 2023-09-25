@@ -838,3 +838,25 @@ C:\Program Files\jdk-17.0.2+8
 `DriverView`
 
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/beeab78a-d7bf-48e7-b1b5-2b087a251fc8)
+
+
+# Sniffing
+
+**MAC Spoof**
+
+`macof -i eth0 -n 100`
+
+
+**DHCP starvation**
+
+`yersinia -I`
+
+"h" for HELP
+
+"F2" to set DHCP mode
+
+"x" to show available options
+
+"1" To start attack
+
+"q" to Stop attack
