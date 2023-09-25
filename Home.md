@@ -848,6 +848,25 @@ C:\Program Files\jdk-17.0.2+8
 
 `arpspoof -i eth0 -t [IP1] [IP2]` (Informs (IP2) that the target system (IP1) has our MAC address)
 
+`Cain & Abel`
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/a23d0f32-b75c-484b-80af-84bccc618302)
+
+
+**MAC Changer**
+
+`Smac tool` (Change mac address -Windows-)
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/28745dfc-8c7c-4c9d-9231-fd26758bb3fa)
+
+`macchanger -a` (Set random mac address -Linux)
+
+`macchanger -m [MAC]` (Set a specific MAC address -Linux)
+
+
+
+
+
 
 
 **DHCP starvation**
