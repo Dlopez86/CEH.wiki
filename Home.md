@@ -865,10 +865,6 @@ C:\Program Files\jdk-17.0.2+8
 
 
 
-
-
-
-
 **DHCP starvation**
 
 `yersinia -I`
@@ -882,3 +878,17 @@ C:\Program Files\jdk-17.0.2+8
 "1" To start attack
 
 "q" to Stop attack
+
+
+**Wireshark**
+
+Filters:
+
+https://insights.profitap.com/14-powerful-wireshark-filters-to-use
+
+Expert information 
+
+Analize -> Expert information
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/19b976c8-889b-4581-bd02-d1961f0a57f7)
+
