@@ -1200,7 +1200,14 @@ FTP
 
 
 
+# Hacking Web Applications
 
+
+**Grab web tecnlogies**
+
+`whatweb -v [Target Web Application]`
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/e2ba3b42-049c-41e2-8887-32adb0bbbdcd)
 
 
 
