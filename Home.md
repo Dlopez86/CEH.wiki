@@ -1244,4 +1244,9 @@ FTP
 
 
 
+**Vulnerabilities scanner**
+
+Vega
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/0f63efdd-48b8-4445-9a42-cc374999d083)
 
