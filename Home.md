@@ -977,5 +977,21 @@ https://phishtank.org/
 
 
 
+# Session Hijacking
+
+**Zed Attack Proxy (ZAP)**
+
+On the target Machine 
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/0c228124-94a5-4a27-93e0-dd7baf3f00f7)
+
+On the hacker Machine
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/fa868a5c-20ef-47c6-896b-a241dbc64b08)
+
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/d45530c4-0576-40f6-a7dd-8e3abebb7771)
+
+
 
 
