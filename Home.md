@@ -993,5 +993,9 @@ On the hacker Machine
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/d45530c4-0576-40f6-a7dd-8e3abebb7771)
 
 
+![image](https://github.com/Dlopez86/CEH/assets/145257362/970c2369-373f-4958-9020-ed20993bac82)
+
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/4441d7d4-1313-46b9-ab10-45baeab93654)
 
 
