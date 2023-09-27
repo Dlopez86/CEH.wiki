@@ -1138,5 +1138,18 @@ Navigate to the directory of ghost_eye
 `GET / HTTP/1.0` 
 
 
+**Enumerate Web Server Information using Nmap Scripting**
+
+`nmap -sV --script=http-enum [target website]`
+
+`nmap --script hostmap-bfk -script-args hostmap-bfk.prefix=hostmap- [target website]`
+
+`nmap --script http-trace -d [target website]`
+
+`nmap -p80 --script http-waf-detect [target website]`
+
+
+
+
 
 
