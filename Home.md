@@ -1300,8 +1300,12 @@ Metasploit:
 
 `use auxiliary/scanner/http/wordpress_login_enum`
 
-`set PASS_FILE password.txt and press Enter to set the file containing the passwords. (here, we are using the password.txt password file).`
-`set RHOSTS [IP Address] (here, 10.10.1.22) and press Enter to set the target IP address. (Here, the IP address of Windows Server 2022 is 10.10.1.22).`
-`set RPORT [PORT] and press Enter to set the target port.`
-`set TARGETURI [URL] and press Enter to set the base path to the WordPress website (Here, the IP address of Windows Server 2022 is 10.10.1.22).`
+`set PASS_FILE password.txt`
+
+`set RHOSTS [IP Address]`
+
+`set RPORT [PORT]`
+
+`set TARGETURI [URL]`
+
 `set USERNAME [User] `
