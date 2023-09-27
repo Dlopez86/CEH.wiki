@@ -1039,6 +1039,13 @@ Bettercap
 
 # Evading IDS, Firewalls, and Honeypots
 
+**NMAP Scans**
+
+`nmap -sP [RANGE IP]` (Scans live machines)
+
+`nmap -sI [Zombie IP] [Target IP]` (Scan using zombie machine)
+
+
 **HTTP/FTP Tunneling**
 
 HTThost
