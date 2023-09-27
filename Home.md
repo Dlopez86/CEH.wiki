@@ -1176,9 +1176,6 @@ HTTP Forms
 `"index.php:param1=value1&param2=value2&user=^USER^&pwd=^PASS^&paramn=valn:[F|S]=messageshowed"`
 
 hydra -l admin -P pass.txt https://url.com https-post-form "index.php:param1=value123&user=^USER^&pass=^PASS^:S=Success!!"
- # in this example we are in an https post form situation, 
- # as we may notice as request line we have the following structure
- # page:parameters:S=message_to_show_in_case_of_failure
 
 
 HTTP Get Login Forms
