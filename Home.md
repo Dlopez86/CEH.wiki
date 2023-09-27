@@ -1250,3 +1250,35 @@ Vega
 
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/0f63efdd-48b8-4445-9a42-cc374999d083)
 
+
+**ClickJacking checker**
+
+
+echo "http://URL" | tee domain.txt 
+
+`python3 clickJackPoc.py -f domain.txt `
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/ad2b9675-67ff-46d1-9569-55d40781a086)
+
+
+**brute-force attack**
+
+using Burp Suite
+
+https://portswigger.net/support/using-burp-to-brute-force-a-login-page
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/8dd60f90-f64a-48fb-a9d2-15d7ad849fad)
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/9495ca13-2d3d-41f6-a5c3-9878896c613e)
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/b4531c5b-9e85-430a-8ebf-fccd5db8af64)
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/5e03ccda-193d-43d8-ac75-e351c77dbdaf)
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/46e619c3-e4f2-4605-8196-107236addff0)
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/e9cec05b-0250-42c2-98be-da171b10e81d)
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/8921250b-68f9-4bed-b170-7811d635e33b)
+
+
