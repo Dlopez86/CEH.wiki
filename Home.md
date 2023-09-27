@@ -1001,7 +1001,9 @@ On the hacker Machine
 
 **ARP Spoofing**
 
-Bettercap:
+Bettercap
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/0c75093d-549b-4265-8283-b99acbbdce87)
 
 `bettercap -iface eth0 `
 
