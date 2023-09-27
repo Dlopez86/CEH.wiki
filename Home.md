@@ -1261,6 +1261,14 @@ echo "http://URL" | tee domain.txt
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/ad2b9675-67ff-46d1-9569-55d40781a086)
 
 
+
+**Identify XSS Vulnerabilities**
+
+`python3 pwnxss.py -u [URL]`
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/fb744db6-94c0-4caf-999d-ed80aefc39b9)
+
+
 **brute-force attack**
 
 using Burp Suite
