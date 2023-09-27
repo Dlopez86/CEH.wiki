@@ -1036,3 +1036,23 @@ Bettercap
 
 `set net.sniff.regexp '.password=.+' ` (Regular expression to sniff passwords)
 
+
+# Evading IDS, Firewalls, and Honeypots
+
+**HTTP/FTP Tunneling**
+
+HTThost
+
+En la máquina de "Salto":
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/4a5e60d5-c000-44f1-a72a-05f2b4760dc3)
+
+
+En la máquina "cliente":
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/1ea5276d-35d4-4eab-bca7-3294404c00f5)
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/1081c4cf-1ff1-4d26-9d9b-729f40ebfbc7)
+
+
+
