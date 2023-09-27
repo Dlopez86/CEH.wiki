@@ -1290,3 +1290,4 @@ https://portswigger.net/support/using-burp-to-brute-force-a-login-page
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/8921250b-68f9-4bed-b170-7811d635e33b)
 
 
+22
