@@ -1125,5 +1125,18 @@ Navigate to the directory of ghost_eye
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/3988247f-0c72-4dc3-8f34-8f7901a12881)
 
 
+**Netcat and Telnet**
+
+`nc -vv [URL] 80`
+
+`GET / HTTP/1.0` 
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/da7a581f-85ec-430c-a936-889f203983b3)
+
+`telnet [URL] 80`
+
+`GET / HTTP/1.0` 
+
+
 
 
