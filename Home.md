@@ -1203,11 +1203,45 @@ FTP
 # Hacking Web Applications
 
 
-**Grab web tecnlogies**
+**Grab web technologies**
 
 `whatweb -v [Target Web Application]`
 
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/e2ba3b42-049c-41e2-8887-32adb0bbbdcd)
+
+
+**ZAP** (find potencial vuln with advanced scanner)
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/faa951d0-5bb3-4ca9-964c-cfa4a4e8287b)
+
+
+**Check for load balancer**
+
+`dig [URL]` (if shows severals IPs like the next example there is a load balancer)
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/ec4fec65-44d4-4c82-833c-75e4f3dc2b30)
+
+`lbd [url]`
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/440d2d8b-d53f-4a99-90ad-8d101da2e2c2)
+
+
+**Identify Web Server Directories**
+
+`nmap -sV --script=http-enum [target domain or IP address]`
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/aecf6321-bb9b-4f68-ac51-1a131afc0701)
+
+
+`gobuster dir -u [Target Website] -w folders.txt`
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/0ac4ac25-6066-4825-8f80-0b0ba1b4d153)
+
+
+`python3 dirsearch.py -u [Target Website]`
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/cfe538ca-b211-4b23-bc0f-de3dcdf78e1c)
+
 
 
 
