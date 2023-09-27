@@ -1119,7 +1119,7 @@ Navigate to the directory of ghost_eye
 
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/31d65506-bbd5-4dbc-97c5-c5d453ff3e62)
 
-(Can get emails accounts)
+uniscan -u [URL] -d (Can get emails accounts)
 
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/7a425436-0937-4850-bbc4-a6aa51eaf30c)
 
