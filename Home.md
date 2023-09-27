@@ -1251,6 +1251,12 @@ Vega
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/0f63efdd-48b8-4445-9a42-cc374999d083)
 
 
+N-Stalker Web Application Security Scanner
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/a25bbcf1-8bff-47ef-a4f0-f6aef6aa0559)
+
+
+
 **ClickJacking checker**
 
 
