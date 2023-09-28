@@ -1358,7 +1358,7 @@ Metasploit:
 
 **DSSS**
 
-python3 dsss.py -u "http://vulnwebsite/sectionA.php?id=1" --cookie="[cookie]"
+`python3 dsss.py -u "http://vulnwebsite/sectionA.php?id=1" --cookie="[cookie]"`
 
 
 **SQLMAP**
