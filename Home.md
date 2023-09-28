@@ -1142,6 +1142,7 @@ uniscan -u [URL] -d (Can get emails accounts)
 
 `GET / HTTP/1.0` 
 
+(shows etag)
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/da7a581f-85ec-430c-a936-889f203983b3)
 
 `telnet [URL] 80`
