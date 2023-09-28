@@ -1361,6 +1361,13 @@ Metasploit:
 `python3 dsss.py -u "http://vulnwebsite/sectionA.php?id=1" --cookie="[cookie]"`
 
 
+**ZAP**
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/0decc60c-250b-40da-b31a-fc1ac39472a2)
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/06421614-7dc1-4dcb-ba69-1ad997f56381)
+
+
 **SQLMAP**
 
 `sqlmap -u "http://vulnwebsite/sectionA.php?id=1" --cookie="[cookie]" --dbs` (Extracts databases)
