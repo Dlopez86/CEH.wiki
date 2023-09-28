@@ -629,6 +629,8 @@ Wmi
 
 john --format=NT --wordlist=wordlist.txt  hash_ntlm.txt
 
+https://hashes.com/en/decrypt/hash
+
 
 **Limpiar huellas**
 
