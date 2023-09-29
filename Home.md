@@ -1397,6 +1397,10 @@ Metasploit:
 
 # Hacking Wireless Networks
 
-**Crack WEB Keys**
+**Crack WEP Keys**
 
-`aircrack-ng file.cap `
+`aircrack-ng fileWEP.cap `
+
+**Crack WPA Keys**
+
+aircrack-ng -a2 -b [Target BSSID] -w password.txt fileWPA2.cap'
