@@ -1,3 +1,5 @@
+https://book.thegurusec.com/certifications/certified-ethical-hacker-practical
+
 # Footprinting and Reconnaissance
 
 Youtube Metadata
