@@ -1405,4 +1405,4 @@ Metasploit:
 
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/e0fd36f8-c150-46e3-9ecc-77beceb8d8d6)
 
-aircrack-ng -a2 -b [Target BSSID] -w password.txt fileWPA2.cap'
+`aircrack-ng -a2 -b [Target BSSID] -w password.txt fileWPA2.cap`
