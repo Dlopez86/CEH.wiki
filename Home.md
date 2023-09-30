@@ -1433,3 +1433,16 @@ Metasploit:
 `sessions 1`
 
 `sysinfo`
+
+
+**PhoneSploit**
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/5956d207-d575-4d38-b253-7784e3db13dc)
+
+`python3 -m pip install colorama`
+
+`python3 phonesploit.py`
+
+`3 (Connect new phone)`
+
+
