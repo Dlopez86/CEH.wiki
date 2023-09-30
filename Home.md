@@ -1429,3 +1429,7 @@ Metasploit:
 `set LPORT [PORT]`
 
 `exploit -j -z`
+
+`sessions 1`
+
+`sysinfo`
