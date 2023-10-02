@@ -1483,5 +1483,23 @@ https://www.sisik.eu/apk-tool
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/ab1cd148-e1b9-4810-b335-066fc3892eb6)
 
 
+# IoT and OT Hacking
+
+
+**Shodan**
+
+https://www.shodan.io/
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/8631399e-c94a-41fa-af76-d24fc3e7c28e)
+
+
+**MQ Telmetric Publish Message.**
+
+MQTT
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/aa01ef4e-cdb4-4fcc-a673-238bf0b68b74)
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/6716657e-c717-4583-af4c-623dea0d1931)
+
 
 
