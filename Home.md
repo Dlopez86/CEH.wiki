@@ -1521,7 +1521,7 @@ finds the open S3 buckets:
 
 `python3 ./s3scanner.py --include-closed --out-file found.txt --dump names.txt`
 
-python ./s3scanner.py --list names.txt
+`python ./s3scanner.py --list names.txt`
 
 
 
