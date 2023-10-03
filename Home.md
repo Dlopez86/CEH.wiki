@@ -1503,3 +1503,25 @@ MQTT
 
 
 
+# Cloud Computing
+
+
+**S3 Bucket Enumeration**
+
+`ruby lazys3.rb [Company]` 
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/2eb762ea-bf97-415b-ac62-95a33f776625)
+
+
+finds the open S3 buckets:
+
+`python3 ./s3scanner.py sites.txt`
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/4c77dcc3-c5d5-4a95-a09b-af4e50a483de)
+
+`python3 ./s3scanner.py --include-closed --out-file found.txt --dump names.txt`
+
+python ./s3scanner.py --list names.txt
+
+
+
