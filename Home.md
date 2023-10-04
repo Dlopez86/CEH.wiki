@@ -1208,6 +1208,10 @@ FTP
 
 `hydra -L Usernames.txt -P Passwords.txt ftp://[IP]`
 
+SMB
+
+hydra -t 1 -V -f -l administrator -P /usr/share/wordlists/rockyou.txt $ip smb
+
 
 
 # Hacking Web Applications
