@@ -1524,4 +1524,21 @@ finds the open S3 buckets:
 `python ./s3scanner.py --list names.txt`
 
 
+# Cryptography
+
+**Hash MD5 CRC SHA1**
+
+Hash calc
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/95b4cf8b-83c9-4d98-8f9f-c97ec64e447e)
+
+MD5 calculator
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/c5681555-c288-465b-b1f7-d35529996966)
+
+Hash My Files
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/20b6646b-79aa-4169-8886-ea0f1e82014d)
+
+
 
