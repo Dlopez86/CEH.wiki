@@ -1542,3 +1542,30 @@ Hash My Files
 
 
 
+**CRYPT**
+
+**Cryptoforge**
+
+.cfg
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/25ddcd9e-b425-4324-bfae-18b504bca119)
+
+
+**BtcTextEncoder**
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/71af9bb0-9ef4-44e6-9b90-d5a22500c4f7)
+
+
+**CryptoAnalisis**
+
+**CrypTool**
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/5a89d375-ef60-46c5-97f4-87e76bdea5ac)
+
+**AlphaPeeler**
+
+![image](https://github.com/Dlopez86/CEH/assets/145257362/7c2b3efe-41b1-48c8-b899-7cc8129625d4)
+
+
+
+
