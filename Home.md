@@ -1441,6 +1441,8 @@ Metasploit:
 
 **PhoneSploit**
 
+**adbport 5555**
+
 ![image](https://github.com/Dlopez86/CEH/assets/145257362/5956d207-d575-4d38-b253-7784e3db13dc)
 
 `python3 -m pip install colorama`
