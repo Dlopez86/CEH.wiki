@@ -235,7 +235,8 @@ Advanced IP Scanner
 
 **OS Discovery**
 
-`nmap --script smb-os-discovery.nse [Target IP Range]`
+FQDN
+`nmap --script smb-os-discovery.nse [Target IP Range]` 
 
 `nmap -O -T4 [Target IP Range]`
 
