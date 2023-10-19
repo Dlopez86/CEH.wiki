@@ -353,7 +353,7 @@ ADexplorer
 
 `connection.bind()` 
 
-`server.info` (CAN GET DOMAIN NAME)
+`server.info` (CAN GET DOMAIN NAME and LDAP version)
 
 `connection.search(search_base='DC=dominio,DC=com',search_filter='(&(objectclass=*))',search_scope='SUBTREE', attributes='*')`
 
