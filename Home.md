@@ -638,6 +638,7 @@ Wmi
 **CRACKING HASHES**
 
 john --format=NT --wordlist=wordlist.txt  hash_ntlm.txt
+
 john --format=raw-md5 --wordlist=wordlist.txt hash.txt
 
 https://hashes.com/en/decrypt/hash
