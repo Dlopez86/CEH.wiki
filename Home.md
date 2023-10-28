@@ -1403,6 +1403,8 @@ Send PHP reverse shell
 
 **DSSS**
 
+`document.cookie`
+
 `python3 dsss.py -u "http://vulnwebsite/sectionA.php?id=1" --cookie="[cookie]"`
 
 
